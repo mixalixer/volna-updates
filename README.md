@@ -17,6 +17,13 @@ Windows 10 или 11, 64 бита. Распакуйте папку `Volna` в п
 ## Что умеет
 
 - **Моя волна.** Одна кнопка, и играет музыка из ваших миксов и любимого.
+- **Повтор, перемешивание и очередь.** Любой трек можно поставить следующим.
+- **Плейлисты.** Создание, описание и обложка прямо в программе.
+- **Импорт** из Spotify, Apple Music, YouTube и Deezer: вставьте ссылку в поиск, и Volna найдёт те же треки в SoundCloud.
+- **Живые обои** с обложкой, спектром и словами песни. Ставятся одной кнопкой: меню значка → «Расширения».
+- **Страница артиста.** Нажмите на имя, чтобы увидеть его треки и альбомы.
+- **Итоги.** Сколько вы слушаете и что чаще всего. Данные остаются на компьютере.
+- **Эквалайзер, таймер сна и горячие клавиши.**
 - **Лента по дням.** Новое от подписок можно включить целиком.
 - **Любимое обложками**, с поиском по всем лайкам.
 - **Мини-плеер** поверх других окон, пока Volna свёрнута.
@@ -37,7 +44,7 @@ Windows 10 или 11, 64 бита. Распакуйте папку `Volna` в п
 
 ## English
 
-Volna plays your SoundCloud music in its own Windows window: one-button mix, feed by day, likes as covers, mini player, offline files and Discord status. The interface is in Russian. **[Download Volna.zip](https://github.com/mixalixer/volna-updates/raw/main/Volna.zip)**, unpack it and run `Volna.exe` (Windows 10/11, 64-bit).
+Volna plays your SoundCloud music in its own Windows window: one-button mix, feed by day, likes as covers, queue with shuffle and repeat, playlist import from Spotify, Apple Music, YouTube and Deezer, live wallpaper with lyrics, equalizer, mini player, offline files and Discord status. The interface is in Russian. **[Download Volna.zip](https://github.com/mixalixer/volna-updates/raw/main/Volna.zip)**, unpack it and run `Volna.exe` (Windows 10/11, 64-bit).
 
 ---
 
