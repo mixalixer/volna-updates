@@ -1,2 +1,2 @@
-SoundCloud → живые обои	1.7.2	d5e516a90b8dd0de815118cdd33412d3713e12a9b50ca6a6167c7bcfb989d967	wallpaper-1.7.2.zip
+SoundCloud → живые обои	1.7.3	8529477355252179b5c265da4083da5482ea0925d936a04b1c1a838281173608	wallpaper-1.7.3.zip
 SoundCloud Remote Control	1.3.0	b28f8ed64161920ead81a6c9ee86fc00c6990c85ebfa0c445061dbf1077ce9c6	remote-1.3.0.zip
